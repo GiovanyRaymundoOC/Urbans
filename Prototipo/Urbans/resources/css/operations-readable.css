@@ -1,0 +1,54 @@
+.ops-shell { font-size: 16px; line-height: 1.5; }
+.ops-actions { align-items: center; flex-wrap: wrap; gap: 8px 14px; min-width: 160px; max-width: 230px; }
+.ops-table th:last-child, .ops-table td:last-child { position: sticky; right: 0; background: #fff; z-index: 1; box-shadow: -5px 0 8px #173f3308; }
+.ops-table th:last-child { background: #f6f8f2; }
+.ops-delete-action { display: inline-flex; flex-direction: column; align-items: flex-start; }
+.ops-delete-button { min-height: 44px; padding: 8px 0; color: #9d382d; font-size: 15px; font-weight: 600; cursor: pointer; }
+.ops-delete-button:hover:not(:disabled) { text-decoration: underline; }
+.ops-delete-button:disabled { color: #6b716b; cursor: not-allowed; }
+.ops-delete-reason { max-width: 190px; white-space: normal; line-height: 1.4; color: #606c60; }
+.ops-delete-dialog { margin: auto; width: min(520px, calc(100vw - 32px)); padding: 28px; border: 1px solid var(--ops-line); border-radius: 16px; color: var(--ops-ink); background: white; box-shadow: 0 20px 70px #102d3233; white-space: normal; }
+.ops-delete-dialog::backdrop { background: #102d3280; }
+.ops-delete-dialog h2 { font-size: 23px; font-weight: 600; margin-bottom: 14px; }
+.ops-delete-dialog p { font-size: 16px; line-height: 1.6; }
+.ops-delete-dialog .ops-form-footer { flex-wrap: wrap; }
+.ops-delete-button:focus-visible { outline: 3px solid #61937a; outline-offset: 3px; }
+.ops-content { display: block !important; }
+.ops-content > [data-flux-main] { min-width: 0; width: 100%; }
+.ops-sidebar { width: 260px; }
+.ops-main-wrap { margin-left: 260px; }
+.ops-nav-link { font-size: 15px; min-height: 48px; }
+.ops-nav-label { font-size: 11px; }
+.ops-topbar, .ops-location, .ops-user, .ops-logout { font-size: 14px; }
+.ops-heading>div>p:last-child, .ops-section-title p, .ops-panel-heading p { font-size: 16px; }
+.ops-eyebrow { font-size: 12px; }
+.ops-button { font-size: 15px; min-height: 48px; gap: 12px; cursor: pointer; }
+.ops-button:disabled { opacity: .55; cursor: not-allowed; }
+.ops-link, .ops-actions { font-size: 15px; }
+.ops-actions a, .ops-detail-link { display: inline-flex; align-items: center; min-height: 44px; }
+.ops-detail-link { margin-left: 12px; }
+.ops-table { font-size: 15px; }
+.ops-table th { font-size: 12px; padding: 18px 20px; }
+.ops-table td { padding: 20px; }
+.ops-table td small, .ops-pill, .ops-id, .ops-count { font-size: 13px; }
+.ops-table td small { max-width: 250px; white-space: normal; }
+.ops-field label, .ops-detail-grid dt { font-size: 15px; }
+.ops-field input, .ops-field select, .ops-field textarea, .ops-search { font-size: 16px; min-height: 50px; }
+.ops-field p, .ops-error, .ops-alert, .ops-notice, .ops-danger-zone p { font-size: 15px; }
+.ops-danger-zone h2, .ops-panel h2, .ops-section-title h2 { font-size: 20px; }
+.ops-filter { align-items: end; flex-wrap: wrap; }
+.ops-filter .ops-field { flex: 1 1 180px; }
+.ops-filter .ops-search { width: 100%; }
+.ops-run-form .ops-field { margin-bottom: 8px; }
+.ops-run-form .ops-form-grid, .ops-detail-grid { gap: 24px; }
+.ops-run-table .ops-table { white-space: normal; min-width: 900px; }
+.ops-run-table .ops-table td:nth-child(2) { min-width: 220px; }
+.ops-run-table .ops-table td:last-child { min-width: 195px; }
+.ops-package-header { gap: 24px; flex-wrap: wrap; }
+.ops-package-date { max-width: 100%; }
+.ops-run-table, .ops-panel { min-width: 0; }
+.ops-content [data-flux-input], .ops-content [data-flux-select], .ops-content [data-flux-button] { min-height: 48px; font-size: 16px; }
+.ops-content [data-flux-label], .ops-content [data-flux-subheading] { font-size: 16px; }
+.ops-field input:focus-visible, .ops-field select:focus-visible, .ops-button:focus-visible, .ops-link:focus-visible, .ops-nav-link:focus-visible { outline: 3px solid #61937a; outline-offset: 3px; }
+@media(max-width:1100px) { .ops-sidebar { width: 220px; } .ops-main-wrap { margin-left: 220px; } .ops-nav-link { font-size: 14px; } }
+@media(max-width:760px) { .ops-main-wrap { margin-left: 0; } .ops-form-grid, .ops-detail-grid { grid-template-columns: 1fr; } .ops-filter { align-items: stretch; } .ops-mobile-menu { font-size: 16px; } .ops-detail-link { margin-left: 0; display: flex; } .ops-heading h1 { font-size: 32px; } }

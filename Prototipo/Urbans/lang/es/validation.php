@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'confirmed' => 'La confirmación de :attribute no coincide.',
+    'after_or_equal' => 'El campo :attribute debe ser igual o posterior a :date.',
+    'boolean' => 'El valor de :attribute no es válido.',
+    'date' => 'El campo :attribute debe contener una fecha válida.',
+    'after' => 'La fecha y hora de :attribute deben ser posteriores al momento actual.',
+    'before_or_equal' => 'El campo :attribute no puede ser posterior a :date.',
+    'required_with' => 'El campo :attribute es obligatorio cuando se proporciona :values.',
+    'email' => 'El campo :attribute debe contener un correo electrónico válido.',
+    'distinct' => 'El campo :attribute no puede repetirse.',
+    'required' => 'El campo :attribute es obligatorio.',
+    'string' => 'El campo :attribute debe ser texto.',
+    'numeric' => 'El campo :attribute debe ser numérico.',
+    'integer' => 'El campo :attribute debe ser un número entero.',
+    'unique' => 'El valor de :attribute ya está registrado.',
+    'exists' => 'El valor seleccionado de :attribute no existe.',
+    'different' => 'Los campos :attribute y :other deben ser distintos.',
+    'date_format' => 'El campo :attribute debe tener el formato :format.',
+    'regex' => 'El formato de :attribute no es válido.',
+    'in' => 'El valor de :attribute no es válido.',
+    'gt' => ['numeric' => 'El campo :attribute debe ser mayor que :value.'],
+    'min' => ['numeric' => 'El campo :attribute debe ser al menos :min.', 'string' => 'El campo :attribute debe contener al menos :min caracteres.'],
+    'max' => ['numeric' => 'El campo :attribute no puede superar :max.', 'string' => 'El campo :attribute no puede superar :max caracteres.'],
+    'attributes' => ['nombre' => 'nombre', 'apellido_paterno' => 'apellido paterno', 'apellido_materno' => 'apellido materno', 'id_sucursal_salida' => 'origen', 'id_sucursal_llegada' => 'destino', 'codigo_urban' => 'código de unidad', 'numero_asientos' => 'número de asientos', 'id_socio' => 'socio', 'tarifa_clientes' => 'tarifa de pasajero', 'tarifa_paquete' => 'tarifa de paquete'],
+];

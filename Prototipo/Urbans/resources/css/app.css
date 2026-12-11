@@ -1,0 +1,108 @@
+@import 'tailwindcss';
+@import '../../vendor/livewire/flux/dist/flux.css';
+@import './operations.css';
+@import './operations-readable.css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/flux-pro/stubs/**/*.blade.php';
+@source '../../vendor/livewire/flux/stubs/**/*.blade.php';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --breakpoint-xs: 469px;
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 769px;
+    --breakpoint-lg: 1025px;
+    --breakpoint-xl: 1280px;
+    --breakpoint-2xl: 1536px;
+
+    --color-zinc-50: #fafafa;
+    --color-zinc-100: #f5f5f5;
+    --color-zinc-200: #e5e5e5;
+    --color-zinc-300: #d4d4d4;
+    --color-zinc-400: #a3a3a3;
+    --color-zinc-500: #737373;
+    --color-zinc-600: #525252;
+    --color-zinc-700: #404040;
+    --color-zinc-800: #262626;
+    --color-zinc-900: #171717;
+    --color-zinc-950: #0a0a0a;
+
+    --color-accent: #153F3B;
+    --color-accent-content: #153F3B;
+    --color-accent-foreground: var(--color-white);
+
+    --color-azul_menu: #153F3B;
+    --color-rojo_boton: #F9B2B2;
+    --color-rojo_texto: #B73131;
+    --color-azul_rebajado: #D5ED9A;
+    --color-verde_texto: #019031;
+
+}
+
+@layer theme {
+    .dark {
+        --color-accent: var(--color-white);
+        --color-accent-content: var(--color-white);
+        --color-accent-foreground: var(--color-neutral-800);
+    }
+}
+
+@layer base {
+
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentColor);
+    }
+}
+
+[data-flux-field]:not(ui-radio, ui-checkbox) {
+    @apply grid gap-2;
+}
+
+[data-flux-label] {
+    @apply !mb-0 !leading-tight;
+}
+
+input:focus[data-flux-control],
+textarea:focus[data-flux-control],
+select:focus[data-flux-control] {
+    @apply outline-hidden ring-2 ring-accent ring-offset-2 ring-offset-accent-foreground;
+}
+
+@layer components {
+    [data-flux-sidebar-header] {
+        justify-content: center !important;
+    }
+}
+
+[data-flux-avatar] {
+    background-color: var(--color-azul_menu) !important;
+    color: white !important;
+    font-weight: bold !important;
+}
+
+/* Tabla compacta */
+.compact-table [data-flux-table-cell],
+.compact-table [data-flux-table-column] {
+    padding-left: 0.35rem !important;
+    padding-right: 0.35rem !important;
+}
+
+.compact-table [data-flux-table-row] {
+    gap: 0 !important;
+}
+
+/* Responsive: ocultar columnas menos importantes en pantallas pequeñas */
+@media (max-width: 768px) {
+    .compact-table .col-hide-sm {
+        display: none !important;
+    }
+}
